@@ -12,6 +12,11 @@ A responsive personal portfolio website built using HTML, CSS, JavaScript, Flask
 - Flask Backend
 - MySQL Database Integration
 
+## 🚀 Live Demo
+
+👉 Check my live portfolio here:  
+https://Tanusri-Dummu.github.io/Personal-Portfolio-Website/
+
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
