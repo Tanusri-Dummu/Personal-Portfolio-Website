@@ -53,4 +53,4 @@ Portfolio/
 
 **Tanusri Dummu**
 
-B.Tech CSE Student | Aspiring Full Stack Developer
+B.Tech CSE Student  | Aspiring Full Stack Developer
